@@ -45,3 +45,16 @@ Dự án tìm hiểu các phương pháp giảm thiểu lỗi trong quá trình 
 ## 6. Tác giả
 
 Thực hiện trong khuôn khổ bài học và thực hành về kiểm thử, đảm bảo chất lượng phần mềm.
+
+## 7. Chạy kiểm tra các checkpoint
+
+Các kiểm tra CP1-CP4 được đặt tại `tests/kiem_thu_loi.py`. Chạy từ thư mục gốc repository:
+
+```bash
+python3 -m unittest discover -s tests -p "kiem_thu_loi.py"
+```
+
+Kiểm tra sẽ báo rõ checkpoint và tệp cần bổ sung khi điều kiện chưa đạt. Một số nội dung
+cần chạy ứng dụng hoặc xác minh trên Rollbar Dashboard được ghi thành checklist thủ công
+trong `checkpoint.md`; kiểm tra tự động không thay thế các bước đó. Khi hoàn tất các
+checkpoint, chạy lại đúng lệnh trên để kiểm tra tổng thể.
